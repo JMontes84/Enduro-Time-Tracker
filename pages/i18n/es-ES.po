@@ -1,0 +1,36 @@
+msgid "time_check"
+msgstr "Limitada"
+
+msgid "meta"
+msgstr "Meta"
+
+msgid "parc_ferme"
+msgstr "Parque Cerrado"
+
+msgid "penalty"
+msgstr "Penalización"
+
+msgid "start"
+msgstr "Inicio"
+
+msgid "config"
+msgstr "CONFIGURACIÓN"
+
+msgid "configuration"
+msgstr "Configuración"
+
+msgid "back"
+msgstr "REGRESAR"
+
+msgid "first_time_gap"
+msgstr "Primera Brecha"
+
+msgid "second_time_gap"
+msgstr "Segunda Brecha"
+
+msgid "starting_time"
+msgstr "Tiempo de Inicio"
+
+msgid "lap_count"
+msgstr "Número de Vueltas"
+

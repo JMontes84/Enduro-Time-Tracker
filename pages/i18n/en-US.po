@@ -1,0 +1,36 @@
+msgid "time_check"
+msgstr "Time Check"
+
+msgid "meta"
+msgstr "Meta"
+
+msgid "parc_ferme"
+msgstr "Parc Ferme"
+
+msgid "penalty"
+msgstr "Penalty"
+
+msgid "start"
+msgstr "Start"
+
+msgid "config"
+msgstr "CONFIG"
+
+msgid "configuration"
+msgstr "Configuration"
+
+msgid "back"
+msgstr "BACK"
+
+msgid "first_time_gap"
+msgstr "First Time Gap"
+
+msgid "second_time_gap"
+msgstr "Second Time Gap"
+
+msgid "starting_time"
+msgstr "Starting Time"
+
+msgid "lap_count"
+msgstr "Lap Count"
+

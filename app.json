@@ -1,0 +1,70 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1105565,
+    "appName": "Enduro",
+    "appType": "app",
+    "extType": "workout",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "iconApp.png",
+    "vender": "Jaime Montes jmontes_autrique@hotmail.com",
+    "description": "An app for time tracking in Enduro Racing"
+  },
+  "permissions": [
+    "device:os.notification",
+    "device:os.vibrate",
+    "data:os.device.info",
+    "device:os.alarm",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.6",
+      "target": "3.6",
+      "minVersion": "3.6"
+    }
+  },
+  "targets": {
+    "common": {
+      "module": {
+        "data-widget": {
+          "widgets": [
+            {
+              "path": "workout-extend/index",
+              "name": "Enduro Timer",
+              "icon": "iconApp.png",
+              "window": {
+                "isPinned": 1
+              },
+              "runtime": {
+                "ability": [
+                  {
+                    "type": 1,
+                    "subType": []
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "page": {
+          "pages": [
+            "pages/enduro",
+            "pages/config"
+          ]
+        }        
+      },
+      "platforms": [
+        {
+          "st": "r"
+        }
+      ],
+      "designWidth": 480
+    }
+  },
+  "debug": false,
+  "defaultLanguage": "en-US"
+}
